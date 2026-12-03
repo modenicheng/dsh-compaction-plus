@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
   "name": "@modenicheng/dsh-compaction-batch",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Batch compaction across live sessions and subagent trees with bounded concurrency",
   "homepage": "https://github.com/modenicheng/dsh-compaction-plus/tree/main/packages/compaction-batch#readme",
   "bugs": {

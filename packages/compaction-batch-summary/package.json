@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
   "name": "@modenicheng/dsh-compaction-batch-summary",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Per-turn batch summarization of oversized tool results via compactRegion — scaffolded, not implemented in this milestone",
   "homepage": "https://github.com/modenicheng/dsh-compaction-plus/tree/main/packages/compaction-batch-summary#readme",
   "bugs": {

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/package.json",
   "name": "@modenicheng/dsh-compaction-early-prune",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Prunes oversized tool results once pressure enters the band below the compaction threshold, before a summarizing compaction is needed",
   "homepage": "https://github.com/modenicheng/dsh-compaction-plus/tree/main/packages/compaction-early-prune#readme",
   "bugs": {
