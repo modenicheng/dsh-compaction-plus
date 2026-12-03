@@ -1,0 +1,40 @@
+- insert:
+    # C1 — early prune. Runs at every agent/pre-step: while pressure sits in
+    # [pruneThresholdRatio, compactionThreshold), oversized tool results are
+    # rewritten in place (model-free) before the summarizing compaction is
+    # ever needed. The listener registers itself ahead of the shipped
+    # compaction provider's own pre-step listeners (prepend), so the
+    # order-sensitive pairing "prune first, compact later" does not depend on
+    # this layer's activation order.
+    - id: compaction-early-prune
+      name: '@modenicheng/dsh-compaction-early-prune'
+      config:
+        pruneThresholdRatio: 0.6
+
+    # C4 — batch enumeration across live sessions and subagent trees, with a
+    # bounded concurrency. No trigger of its own; the command below drives it.
+    - id: compaction-batch
+      name: '@modenicheng/dsh-compaction-batch'
+      config:
+        concurrency: 2
+
+    # C5 — the /compact-all command over the batch service.
+    - id: command-compact-all
+      name: '@modenicheng/dsh-command-compact-all'
+
+    # C2 — superseded-rule tool-result pruner. NOT implemented in this
+    # milestone: the row is installed disabled so the bundle installs cleanly
+    # and the shipped `@deepseek-ai/dsh-compaction-tool-result-pruner`
+    # (the web template's `tool-result-pruner` row) stays the active
+    # provider. Enabling this row later means overriding that shipped row —
+    # the pruner seam is a singleton, the two are mutually exclusive.
+    - id: compaction-tool-result-pruner-superseded
+      name: '@modenicheng/dsh-compaction-tool-result-pruner-superseded'
+      disabled: true
+
+    # C3 — per-turn batch summarization via compactRegion. NOT implemented in
+    # this milestone (the turn-stopping spike comes first): installed
+    # disabled for the same reason.
+    - id: compaction-batch-summary
+      name: '@modenicheng/dsh-compaction-batch-summary'
+      disabled: true

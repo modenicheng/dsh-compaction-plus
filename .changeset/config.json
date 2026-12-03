@@ -1,0 +1,21 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.1.0/schema.json",
+  "changelog": ["@changesets/changelog-github", { "repo": "modenicheng/dsh-compaction-plus" }],
+  "commit": false,
+  "fixed": [
+    [
+      "@modenicheng/dsh-compaction-early-prune",
+      "@modenicheng/dsh-compaction-tool-result-pruner-superseded",
+      "@modenicheng/dsh-compaction-batch-summary",
+      "@modenicheng/dsh-compaction-batch",
+      "@modenicheng/dsh-command-compact-all",
+      "@modenicheng/dsh-compaction-plus-bundle"
+    ]
+  ],
+  "linked": [],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "ignore": [],
+  "privatePackages": { "version": false, "tag": false }
+}

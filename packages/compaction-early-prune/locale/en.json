@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Early prune",
+    "description": "Prunes oversized tool results once pressure enters the band below the compaction threshold."
+  }
+}

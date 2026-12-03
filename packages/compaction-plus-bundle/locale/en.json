@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Compaction plus",
+    "description": "Prune oversized tool results early, compact many sessions in one batch, and run /compact-all from any conversation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

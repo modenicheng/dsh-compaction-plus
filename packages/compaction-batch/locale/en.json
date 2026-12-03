@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Batch compaction",
+    "description": "Compacts every idle session — and their subagent trees — with bounded concurrency."
+  }
+}

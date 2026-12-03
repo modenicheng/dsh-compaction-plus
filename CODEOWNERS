@@ -1,0 +1,8 @@
+# Default owners for everything in the repo.
+* @modenicheng
+
+# The prune band and the batch enumeration decide what leaves users'
+# model-visible context.
+/packages/compaction-early-prune/ @modenicheng
+/packages/compaction-batch/ @modenicheng
+/docs/ @modenicheng

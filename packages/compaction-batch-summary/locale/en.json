@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Batch summary (scaffold)",
+    "description": "Per-turn summarization of oversized tool results — scaffolded, disabled in this milestone's bundle."
+  }
+}

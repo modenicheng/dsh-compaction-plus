@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "compact-all 命令",
+    "description": "/compact-all 对会话与子代理执行批量压缩，并为每个会话输出一行结果。"
+  }
+}

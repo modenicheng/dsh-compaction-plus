@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@modenicheng/dsh-compaction-tool-result-pruner-superseded",
+  "version": "0.0.0",
+  "description": "Superseded-rule tool-result pruner (read-after-edit, failed-then-succeeded, identical-repeat) — scaffolded, not implemented in this milestone",
+  "homepage": "https://github.com/modenicheng/dsh-compaction-plus/tree/main/packages/compaction-tool-result-pruner-superseded#readme",
+  "bugs": {
+    "url": "https://github.com/modenicheng/dsh-compaction-plus/issues"
+  },
+  "license": "MIT",
+  "author": "modenicheng",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/modenicheng/dsh-compaction-plus.git",
+    "directory": "packages/compaction-tool-result-pruner-superseded"
+  },
+  "files": [
+    "locale/*.json",
+    "lib/index.js",
+    "lib/*.d.ts",
+    "lib/**/*.js.map",
+    "src"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --project unit --root ../.."
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0",
+    "@deepseek-ai/schemastery": "~3.19.0",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.1.0"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=24"
+  }
+}

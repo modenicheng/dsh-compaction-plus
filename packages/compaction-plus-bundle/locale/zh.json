@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "压缩增强",
+    "description": "提前剪枝超长工具结果，批量压缩多个会话与子代理，并在任意会话中运行 /compact-all。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

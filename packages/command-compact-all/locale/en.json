@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Compact-all command",
+    "description": "/compact-all runs batch compaction across sessions and subagents and prints one line per session."
+  }
+}
